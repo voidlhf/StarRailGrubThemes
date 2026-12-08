@@ -20,7 +20,6 @@ stdenvNoCC.mkDerivation {
     homepage = "https://github.com/voidlhf/StarRailGrubThemes";
     description = "A pack of GRUB2 themes for Honkai: Star Rail";
     license = licenses.gpl3;
-    maintainers = with maintainers; [ Wittano ];
     platforms = platforms.linux;
   };
 }
